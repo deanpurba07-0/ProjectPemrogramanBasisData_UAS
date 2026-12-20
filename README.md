@@ -1,3 +1,3 @@
 # ProjectPemrogramanBasisData_UAS
 
-Tugas akhir mata kuliah Pemrograman Basis Data Praktikum.
+Project Mata Kuliah Pemrograman Basis Data Praktikum
